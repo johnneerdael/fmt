@@ -81,7 +81,7 @@ bool namespace_detail_invisible() {
 }
 }  // namespace fmt
 
-// the non-exported namespace 'detail' must be invisible [module.interface]/2
+// the non-exported namespace = 'detail' must be invisible [module.interface]/2
 TEST(module_test, detail_namespace) {
   EXPECT_TRUE(fmt::namespace_detail_invisible());
 }
